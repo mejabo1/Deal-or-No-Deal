@@ -1,0 +1,5 @@
+{
+  "name": "Math Class Deal or No Deal",
+  "description": "A classroom-friendly version of Deal or No Deal with custom rewards ranging from 'Nothing' to a 'Pizza Pi Party'.",
+  "requestFramePermissions": []
+}
